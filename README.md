@@ -201,13 +201,13 @@ AWS_SECRET_ACCESS_KEY
 
 Never store actual AWS credentials in source code or commit them to GitHub.
 
-## 9. Project Validation Status
+## 9.Outcome
 
-The AWS infrastructure has been provisioned and the deployment script has been executed.
+Green environment passed the ALB health check and served the application through the load balancer.
 
-The first Green deployment attempt did not pass the target health check. The rollback logic kept Blue active.
+Blue was scaled to zero after the traffic switch.
 
-The complete automated GitHub Actions build and deployment pipeline, successful traffic switching, and rollback validation remain to be tested.
+CloudWatch dashboard shows CPU, request count, 5xx errors and application logs for both environments.
 
 ## 10. Cost and Cleanup
 
